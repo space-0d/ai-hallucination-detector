@@ -1,0 +1,13 @@
+transformers
+torch
+sentence-transformers
+datasets
+scikit-learn
+numpy
+pandas
+pyarrow
+requests
+gradio
+matplotlib
+joblib
+tqdm

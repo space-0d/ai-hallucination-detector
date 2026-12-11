@@ -1,0 +1,29 @@
+﻿# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Model and dataset caches
+.cache/
+cache/
+huggingface/
+*.cache
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
